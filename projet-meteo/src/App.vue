@@ -3,6 +3,8 @@ import HelloWorld from './components/HelloWorld.vue'
 import TheWelcome from './components/TheWelcome.vue'
 import CitiesList from './views/CitiesList.vue'
 
+
+
 function onListClick () {
   alert('Vous avez cliqué');
 }
@@ -10,6 +12,10 @@ function onListClick () {
 </script>
 
 <template>
+  <router-link to="/">Accueil</router-link>
+  <router-link to="/about">À propos</router-link>
+  <router-link to="/villes">Villes</router-link>
+  <router-view />
   <header>
 <!--    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />-->
 
@@ -17,7 +23,6 @@ function onListClick () {
 <!--      <HelloWorld msg="You did it!" />-->
 <!--    </div>-->
 
-    <CitiesList />
   </header>
 
   <main>
